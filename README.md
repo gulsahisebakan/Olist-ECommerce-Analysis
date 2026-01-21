@@ -1,6 +1,7 @@
 # 📦 Olist E-Commerce Order & Delivery Performance Analysis
 
 ## 📌 Project Overview
+![Power BI Dashboard Overview](powerbi/screenshots/powerbi_dashboard.png)
 
 This project analyzes order and delivery performance data from the Olist e-commerce platform with a focus on understanding growth patterns, delivery efficiency, and late delivery risks over time.
 
@@ -91,6 +92,12 @@ The dashboard prioritizes **clarity, usability, and decision support**, enabling
 ---
 
 ## 📈 Python Visual Analysis
+
+![Growth and Delivery Performance](python/visuals/growth_and_delivery_performance.png)
+
+![Late Delivery Rate with Threshold](python/visuals/late_delivery_rate_with_threshold.png)
+
+![Late Delivery Rate Trend vs Volatility](python/visuals/late_delivery_rate_trend_vs_volatility.png)
 
 Python was used to create **analysis-focused, metric-accurate visualizations** that support deeper analytical exploration and validation of business behavior.
 
@@ -201,3 +208,4 @@ olist-ecommerce-analysis/
 This project showcases an **end-to-end analytical workflow**, from raw data to business insight, emphasizing both **technical accuracy** and **business relevance**.
 
 It reflects a **real-world analytics approach** where **Python and Power BI complement each other rather than compete**.
+
