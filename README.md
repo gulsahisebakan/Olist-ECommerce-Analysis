@@ -22,8 +22,11 @@ The main objective is to transform raw transactional data into actionable busine
 ## 🗂️ Dataset
 
 - **Source:** Olist Brazilian E-Commerce Dataset (Kaggle)
-- **Main table used:** Orders dataset
-- **Granularity:** Individual orders
+- **Primary raw dataset:** `olist_orders_dataset.csv`
+- **Processed analytical dataset:** `olist_monthly_summary.csv`
+- **Granularity:**
+  - Raw data: Individual orders
+  - Processed data: Monthly aggregated metrics
 - **Time range:** Multi-year transactional history
 
 ---
@@ -208,4 +211,5 @@ olist-ecommerce-analysis/
 This project showcases an **end-to-end analytical workflow**, from raw data to business insight, emphasizing both **technical accuracy** and **business relevance**.
 
 It reflects a **real-world analytics approach** where **Python and Power BI complement each other rather than compete**.
+
 
